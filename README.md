@@ -69,3 +69,15 @@ Testfallspezifikation abgeben sowie über die nächste Schritte in unserem Proje
 
 ## Notizen und Bemerkungen
 -
+
+# Lern-Atelier2.5
+### 04.12.2026
+
+## Lernziele
+Mich dafür entscheiden welches Projekt ich definitiv machen werde bis es zu einem vorstellbaren Zustand ist.
+
+## To-Do Liste
+- [ ] Persönliches Projekt
+
+## Notizen und Bemerkungen
+Letztlich finde ich es schwär bei einem Projekt für eine längere Zeit zu arbeiten ohne Interesse dafür zu verlieren oder zu einem anderen Projekt zu wechseln.  
