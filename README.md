@@ -70,7 +70,7 @@ Testfallspezifikation abgeben sowie über die nächste Schritte in unserem Proje
 ## Notizen und Bemerkungen
 -
 
-# Lern-Atelier2.5
+# Lern-Atelier2.6
 ### 04.12.2026
 
 ## Lernziele
